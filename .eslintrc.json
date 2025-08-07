@@ -1,0 +1,6 @@
+{
+  "extends": ["eslint:recommended", "@vitejs/app"],
+  "rules": {
+    "react/prop-types": "off"
+  }
+}
